@@ -6,6 +6,6 @@ This numerical routine was developed by Matt Tillman and is meant to provide a m
 
 ### Current stable release is v1.3 (Intense Incubus).  
 
-Feature list coming soon.
+[Feature list](https://github.com/tillmas/twenty-tester/wiki/Feature-List)
 
 Planned upgrades coming soon.
