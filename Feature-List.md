@@ -1,4 +1,4 @@
-# Features for TTv1.4 Jumping Jackal
+# Features for TTv1.5 Killer Kobold
 
 ## Due to a problem, Jumping Jackal release was deleted.  1.5 will fix these problems.
 
