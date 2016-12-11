@@ -8,7 +8,7 @@ Allows any damage die
 
 Allows damage bonus (separate from attack bonus)
 
-Allows multi attack (either on or off)
+Allows multi attack (either on or off, [known issue](https://github.com/tillmas/twenty-tester/issues/7))
 
 Does not model damage type
 
