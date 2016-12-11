@@ -8,7 +8,7 @@ critdam requires a two inputs.  The first is an integer that tells the function 
 
 The following integers represent the associated critical damage rules.  More house rules can be easily implemented by adding integers to the end and writing the rules within the function.
 
-1 - represents the D&D5e critical damage rule presented in PHB p. 196.  The mechanic adds a single extra damage die of the type being rolled for damage.
+1 - The mechanic adds a single extra damage die of the type being rolled for damage.
 
-2 - represents my house rule.  It rolls 2d10 as percentage dice, and the result is interpreted as follows: 50% chance of no extra damage, 35% chance of 1 extra die, 15% chance of 2 extra dice.
+2 - Rolls 2d10 as percentage dice, and the result is interpreted as follows: 50% chance of no extra damage, 35% chance of 1 extra die, 15% chance of 2 extra dice.
  
