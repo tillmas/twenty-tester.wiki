@@ -1,15 +1,71 @@
-# Features for TTv1.3 INTENSE INCUBUS
+# Features for TTv1.4 Jumping Jackal
 
-Basic movement 
+### Melee Combat
 
-Melee combat 
+Allows attack bonus
 
-Ranged combat
+Allows any damage die
 
-Spell combat
+Allows damage bonus (separate from attack bonus)
 
-Healing actions
+Allows multi attack (either on or off)
 
-Monte Carlo capability
+Does not model damage type
+
+Does not model resistance/immunity
+
+Does not model temporary effects (rage, spell stacking)
+
+### Ranged combat
+
+Allows attack bonus
+
+Allows any damage die
+
+Allows damage bonus (separate from attack bonus)
+
+Does not model multi attack (v. 1.5)
+
+Does not model damage type
+
+Does not model resistance/immunity
+
+Does not model temporary effects (colossus slayer, spell stacking)
+
+### Spell combat
+
+Does not model spells with an attack roll
+
+Does not model saving throws
+
+Allows 2 spells and one cantrip
+
+Models fixed spell slots for two spells
+
+Does not model non combat spells (see healing)
+
+### Healing
+
+Models multiple repetitions of the same healing
+
+Models one kind of healing
+
+Does not model a bonus (e.g. 2d4 +2)
+
+Does not model spell healing AND potion healing
+
+Does not allow healing of anyone but self
+
+### Simulation
+
+Does not allow multi-threading
+
+Limits rounds if desired
+
+Monte Carlo approach
+
+Can simulate any die required (passed as ndX)
+
+Can accept non-playing entries into friend and foe input files (so that they can be updated without losing previous inputs)
 
 
