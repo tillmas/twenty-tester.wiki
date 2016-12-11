@@ -1,5 +1,7 @@
 # Features for TTv1.4 Jumping Jackal
 
+## Due to a problem, Jumping Jackal release was deleted.  1.5 will fix these problems.
+
 ### Melee Combat
 
 Allows attack bonus
@@ -67,5 +69,4 @@ Monte Carlo approach
 Can simulate any die required (passed as ndX)
 
 Can accept non-playing entries into friend and foe input files (so that they can be updated without losing previous inputs)
-
 
