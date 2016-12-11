@@ -8,4 +8,4 @@ This numerical routine was developed by Matt Tillman and is meant to provide a m
 
 [Feature list](https://github.com/tillmas/twenty-tester/wiki/Feature-List)
 
-Planned upgrades coming soon.
+[Upgrade Roadmap](https://github.com/tillmas/twenty-tester/wiki/Upgrade-Roadmap).
