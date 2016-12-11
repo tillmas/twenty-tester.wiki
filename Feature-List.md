@@ -12,6 +12,8 @@ Allows damage bonus (separate from attack bonus)
 
 Allows multi attack (either on or off, [known issue](https://github.com/tillmas/twenty-tester/issues/7))
 
+Models a flexible [critical damage](https://github.com/tillmas/twenty-tester/wiki/Critical-Damage-Rules) rule, but does not model critical fumbles.
+
 Does not model damage type
 
 Does not model resistance/immunity
@@ -26,7 +28,9 @@ Allows any damage die
 
 Allows damage bonus (separate from attack bonus)
 
-Does not model multi attack (v. 1.5)
+Models multi attack
+
+Models a flexible [critical damage](https://github.com/tillmas/twenty-tester/wiki/Critical-Damage-Rules) rule, but does not model critical fumbles.
 
 Does not model damage type
 
@@ -69,4 +73,3 @@ Monte Carlo approach
 Can simulate any die required (passed as ndX)
 
 Can accept non-playing entries into friend and foe input files (so that they can be updated without losing previous inputs)
-
