@@ -4,7 +4,9 @@
 
 This numerical routine was developed by Matt Tillman and is meant to provide a method of simulating combat engagements in d20 game systems.  It was designed to be run in Python 3, and has two input files (friend and foe.csv) that allow the user to control the setup of the engagement.  In addition, it has several modes of screen output, and has a tailorable level of monte carlo simulation.
 
-### Current stable release is v1.3 (Intense Incubus).  
+### Current stable release is v1.5 (Killer Kobold).
+
+Running Instructions for v1.5 and less.  
 
 [Feature list](https://github.com/tillmas/twenty-tester/wiki/Feature-List)
 
