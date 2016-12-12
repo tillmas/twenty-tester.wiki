@@ -1,6 +1,10 @@
 TT.py requires two input files (friend.csv and foe.csv), formatted examples of both of which are provided with the distribution.  This page describes the fields in these files and their use (both files use the same format and mechanic, simply differentiating one side of the combat from the other).
 
-### Fields
+### Run Configuration File (runsetup.cfg) Fields
+
+Included in v1.6d0.
+
+### Friend and Foe Field Descriptions
 
 Group - A simple differentiator, use letters or names	
 
