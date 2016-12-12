@@ -1,4 +1,4 @@
-In TT.py, the following parameters setup the analysis (version 1.5d0 is at line 105).
+In TT.py versions 1.5 and lower, the following parameters setup the analysis (version 1.5d0 is at line 105).
 
 ### ENCOUNTER SETUP
 
