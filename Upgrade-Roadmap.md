@@ -4,9 +4,11 @@ Input file driven inputs
 
 Multiple possible input file names
 
+Data Recording
+
 ###1.7 Mouthy Manticore
 
-Data Recording
+Provide a script tool for creating DOE based setup.cfg files
 
 ### Long Term Objective
 
