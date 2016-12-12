@@ -4,6 +4,8 @@ Critical damage is resolved using the function critdam(), which is called when t
 
 critdam requires a two inputs.  The first is an integer that tells the function which critical roll rule you wish to use (see Rule Selection below).  The second parameter is a string that tells critdam what the damage dice for a unit are (passed as 'ndX' where n is the number of dice and X is the face count, e.g. 2d6)
 
+Regardless of the output of critdam(), the code will treat a "natural" 20 as an automatic hit.
+
 ### Rule Selection
 
 The following integers represent the associated critical damage rules.  More house rules can be easily implemented by adding integers to the end and writing the rules within the function.
