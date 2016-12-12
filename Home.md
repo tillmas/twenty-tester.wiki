@@ -6,7 +6,7 @@ This numerical routine was developed by Matt Tillman and is meant to provide a m
 
 ### Current stable release is v1.5 (Killer Kobold).
 
-Running Instructions for v1.5 and less.  
+[Running Instructions for v1.5 and less](https://github.com/tillmas/twenty-tester/wiki/Instructions)  
 
 [Feature list](https://github.com/tillmas/twenty-tester/wiki/Feature-List)
 
