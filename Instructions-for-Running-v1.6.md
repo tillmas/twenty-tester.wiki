@@ -1,6 +1,6 @@
 ### Files
 
-At least three files must be present in the directory with TT.py in order to run the script.  These must be named Friend.csv, Foe.csv and runsetup.cfg.  The format of both Friend/Foe is the same, and is covered [here](https://github.com/tillmas/twenty-tester/wiki/Input-Files).  Examples are provided with the repository.  The setup file specified (in csv format) the sequence of runs that will be sent to the test routine.
+At least three setup files must be present in the directory with TTDriver.py in order to run the script (in addition to TT.py).  These must be named Friend.csv, Foe.csv and runsetup.cfg.  The format of both Friend/Foe is the same, and is covered [here](https://github.com/tillmas/twenty-tester/wiki/Input-Files).  Examples are provided with the repository.  The setup file specified (in csv format) the sequence of runs that will be sent to the test routine.
 
 ### Run Setup
 
