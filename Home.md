@@ -8,7 +8,7 @@ This numerical routine was developed by Matt Tillman and is meant to provide a m
 
 [Instructions for running v1.5 and less](https://github.com/tillmas/twenty-tester/wiki/Instructions)  
 
-Instructions for running v1.6 (coming soon)
+[Instructions for running v1.6](https://github.com/tillmas/twenty-tester/wiki/Instructions-for-Running-v1.6) 
 
 [Feature list](https://github.com/tillmas/twenty-tester/wiki/Feature-List)
 
